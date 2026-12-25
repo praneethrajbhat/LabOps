@@ -14,7 +14,7 @@ A local enterprise-style test environment with Windows and Linux endpoints, a do
 ## Download here( Download will be available by 26/12/2026)
 - > **Private authorized access only.** 
 - Password:'LabOps'
-[**Download LabOps Full Baseline (28.44 GiB)**](http://raj-bhat.com/LabOps-Full-20261225-154238.7z)
+- [**Download LabOps Full Baseline (28.44 GiB)**](http://raj-bhat.com/LabOps-Full-20261225-154238.7z)
 - Archive: `LabOps-Full-20261225-154238.7z`
 
 
