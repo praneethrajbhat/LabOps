@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-labelledby="title desc">
+  <title id="title">LabOps architecture</title>
+  <desc id="desc">A Windows 11 PC runs VirtualBox and LabOps.ps1. Five VMs share LabOps-NAT: a Windows Server domain controller, two Windows 11 clients, Ubuntu and Rocky Linux. All four clients are joined to ad.labops.test. A private baseline is intended for deployment to another Windows host.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8197b0"/></marker>
+  </defs>
+  <rect width="1200" height="660" fill="#0d1726" rx="18"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <!-- Header -->
+    <text x="40" y="60" font-size="40" font-weight="700" fill="#f6f9ff">LabOps</text>
+    <text x="40" y="88" font-size="20" fill="#a9bfd6">One host. Five connected VMs.</text>
+    <text x="1160" y="60" font-size="17" font-weight="600" text-anchor="end" fill="#9cc6e5">Architecture</text>
+    <!-- Host -->
+    <rect x="40" y="114" width="1120" height="444" rx="18" fill="#142337" stroke="#40576f" stroke-width="2"/>
+    <text x="64" y="153" font-size="23" font-weight="700" fill="#f1f6fd">Windows 11 + VirtualBox</text>
+    <text x="1136" y="153" font-size="19" text-anchor="end" fill="#b2c7dc">LabOps.ps1</text>
+    <!-- DC, all guests directly attached to shared NAT -->
+    <rect x="438" y="176" width="324" height="115" rx="12" fill="#173c38" stroke="#57c49d" stroke-width="2"/>
+    <g fill="none" stroke="#86e1bb" stroke-width="2.1" stroke-linejoin="round">
+      <rect x="464" y="201" width="47" height="16" rx="4"/>
+      <rect x="464" y="222" width="47" height="16" rx="4"/>
+      <rect x="464" y="243" width="47" height="16" rx="4"/>
+      <path d="M473 209h2m9 0h18M473 230h2m9 0h18M473 251h2m9 0h18"/>
+    </g>
+    <text x="530" y="210" fill="#effcf7" font-size="23" font-weight="700">LAB-DC01</text>
+    <text x="530" y="235" fill="#b9dfd1" font-size="18">Windows Server 2022</text>
+    <text x="530" y="260" fill="#90e6c1" font-size="17" font-weight="600">Active Directory + DNS</text>
+    <path d="M600 291v26" fill="none" stroke="#719db5" stroke-width="2.5"/>
+    <!-- Shared network -->
+    <rect x="64" y="317" width="1072" height="44" rx="10" fill="#1c3b53" stroke="#527e9a" stroke-width="1.5"/>
+    <text x="600" y="345" font-size="20" font-weight="600" text-anchor="middle" fill="#d6effb">LabOps-NAT  ·  ad.labops.test</text>
+    <g stroke="#719db5" stroke-width="2.5" fill="none">
+      <path d="M189 361v29M463 361v29M737 361v29M1011 361v29"/>
+    </g>
+    <!-- Windows member 1 -->
+    <g>
+      <rect x="64" y="390" width="250" height="113" rx="12" fill="#1a2d43" stroke="#537b9b" stroke-width="1.5"/>
+      <g stroke="#91cff0" stroke-width="2.5" fill="none">
+        <rect x="83" y="415" width="40" height="30" rx="4"/>
+        <path d="M103 445v8m-12 0h24"/>
+      </g>
+      <text x="138" y="434" font-size="22" font-weight="700" fill="#edf6ff">LAB-WIN01</text>
+      <text x="138" y="460" font-size="18" fill="#a8cbe5">Windows 11</text>
+    </g>
+    <!-- Windows member 2 -->
+    <g>
+      <rect x="338" y="390" width="250" height="113" rx="12" fill="#1a2d43" stroke="#537b9b" stroke-width="1.5"/>
+      <g stroke="#91cff0" stroke-width="2.5" fill="none">
+        <rect x="357" y="415" width="40" height="30" rx="4"/>
+        <path d="M377 445v8m-12 0h24"/>
+      </g>
+      <text x="412" y="434" font-size="22" font-weight="700" fill="#edf6ff">LAB-WIN02</text>
+      <text x="412" y="460" font-size="18" fill="#a8cbe5">Windows 11</text>
+    </g>
+    <!-- Ubuntu member -->
+    <g>
+      <rect x="612" y="390" width="250" height="113" rx="12" fill="#282f3d" stroke="#8d7772" stroke-width="1.5"/>
+      <g stroke="#f1c58e" stroke-width="2.5" fill="none">
+        <rect x="631" y="415" width="40" height="32" rx="4"/>
+        <path d="M639 423l7 7-7 7m12 0h11" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="686" y="434" font-size="22" font-weight="700" fill="#f8f4ee">LAB-UBU01</text>
+      <text x="686" y="460" font-size="18" fill="#e6c4a3">Ubuntu</text>
+    </g>
+    <!-- Rocky member -->
+    <g>
+      <rect x="886" y="390" width="250" height="113" rx="12" fill="#282f3d" stroke="#8d7772" stroke-width="1.5"/>
+      <g stroke="#f1c58e" stroke-width="2.5" fill="none">
+        <rect x="905" y="415" width="40" height="32" rx="4"/>
+        <path d="M913 423l7 7-7 7m12 0h11" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="960" y="434" font-size="22" font-weight="700" fill="#f8f4ee">LAB-RHEL01</text>
+      <text x="960" y="460" font-size="18" fill="#e6c4a3">Rocky Linux</text>
+    </g>
+    <text x="600" y="536" text-anchor="middle" font-size="19" font-weight="600" fill="#9ae1bd">All four clients are domain-joined</text>
+    <!-- Compact lifecycle -->
+    <rect x="40" y="579" width="1120" height="57" rx="12" fill="#17283c" stroke="#354d65"/>
+    <text x="234" y="614" font-size="20" text-anchor="middle" font-weight="600" fill="#deebf8">Private baseline</text>
+    <path d="M394 608H480" stroke="#8197b0" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="600" y="614" font-size="20" text-anchor="middle" font-weight="600" fill="#deebf8">Deploy</text>
+    <path d="M720 608H806" stroke="#8197b0" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="974" y="614" font-size="20" text-anchor="middle" font-weight="600" fill="#deebf8">Start / Reset</text>
+  </g>
+</svg>
