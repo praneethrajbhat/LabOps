@@ -16,10 +16,9 @@ A local enterprise-style test environment with Windows and Linux endpoints, a do
 [**Download LabOps Full Baseline (28.44 GiB)**](http://raj-bhat.com/)
 
 - Archive: `LabOps-Full-20261225-154238.7z`
-- Archive password: `LabOps` (owner-supplied; integrity test still pending)
-- SHA-256 checksum: pending verification
+- > **Private authorized access only.** 
+- Contact for password: https://raj-bhat.com/contact/
 
-> **Private authorized access only.** Host the archive and this credential-containing README behind authentication and HTTPS. Do not make them publicly accessible. Keep the original backup safe. Evaluation versions remain subject to their licence terms and expiry.
 
 ## System requirements
 
