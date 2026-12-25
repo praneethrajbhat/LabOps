@@ -13,7 +13,7 @@ A local enterprise-style test environment with Windows and Linux endpoints, a do
 
 ## Download here
 
-[**Download LabOps Full Baseline (28.44 GiB)**](REPLACE_WITH_PRIVATE_DOWNLOAD_URL)
+[**Download LabOps Full Baseline (28.44 GiB)**](http://raj-bhat.com/)
 
 - Archive: `LabOps-Full-20261225-154238.7z`
 - Archive password: `LabOps` (owner-supplied; integrity test still pending)
@@ -107,3 +107,9 @@ Bring your own tools, accounts and licences. Integrations are proposed use cases
 ## Status
 
 All five VMs were joined and running on the original host; snapshots and compression completed. The archive integrity test and deployment on a fresh PC have not yet passed verification. Tools listed above are optional, not preinstalled.
+
+## Baseline and project status
+
+**Reference build:** five domain-connected VMs and local snapshots created; approximately 68.47 GiB on disk, compressed to 28.44 GiB. Archive integrity verification and fresh-host deployment are pending.
+
+The private VDI baseline, its credentials and the encrypted archive are **not included in this public repository**. Obtain Windows media from [Microsoft's Evaluation Center](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2022) or [Windows 11 downloads](https://www.microsoft.com/software-download/windows11), and Linux media from their official providers. Follow the applicable licence terms; snapshots do not extend evaluation periods.
