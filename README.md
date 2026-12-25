@@ -12,7 +12,6 @@
 A local enterprise-style test environment with Windows and Linux endpoints, a domain controller and a reusable snapshot baseline. Run directly on VirtualBox, without a nested parent VM.
 
 ## Download here( Download will be available by 26/12/2026)
-- > **Private authorized access only.** 
 - Password:'LabOps'
 - [**Download LabOps Full Baseline (28.44 GiB)**](http://raj-bhat.com/LabOps-Full-20261225-154238.7z)
 - Archive: `LabOps-Full-20261225-154238.7z`
